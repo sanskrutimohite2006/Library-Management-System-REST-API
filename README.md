@@ -24,8 +24,8 @@ It provides endpoints to add books, retrieve book details, update book informati
 
 ## 5. Team Members
 Sr. No.	Name	Role
-1	Student 1	Team Leader
-2	Student 2	API Developer
-3	Student 3	Database Developer
-4	Student 4	API Tester
-5	Student 5	Documentation
+1 Sanskruti 	Team Leader
+2	Parth	API Developer
+3	Sayali	Database Developer
+4	Vinayak	API Tester
+5	Anushka	Documentation
