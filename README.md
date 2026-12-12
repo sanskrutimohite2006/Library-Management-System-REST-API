@@ -1,7 +1,5 @@
 # Library-Management-System-REST-API
-## Project title
-Library Management System
-## 1. Main Features
+
 ## 1. Project Title
 Library Management System – REST API
 
