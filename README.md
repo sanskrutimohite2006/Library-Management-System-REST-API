@@ -15,7 +15,7 @@ It provides endpoints to add books, retrieve book details, update book informati
 Update Book Details
 Delete Book Details
 Manage Book Availability
-## 2. Technologies Used
+
 
 ## 4. Technologies Used
 Backend: Node.js
@@ -31,10 +31,4 @@ Sr. No.	Name	Role
 4	parth	API Tester
 5	Vinayak	Documentation
 
-## 5. Team Members
-Sr. No.	Name	Role
-1 Sanskruti 	Team Leader
-2	Parth	API Developer
-3	Sayali	Database Developer
-4	Vinayak	API Tester
-5	Anushka	Documentation
+
