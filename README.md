@@ -1,4 +1,7 @@
 # Library-Management-System-REST-API
+## Project title
+Library Management System
+## 1. Main Features
 ## 1. Project Title
 Library Management System – REST API
 
@@ -14,6 +17,7 @@ It provides endpoints to add books, retrieve book details, update book informati
 Update Book Details
 Delete Book Details
 Manage Book Availability
+## 2. Technologies Used
 
 ## 4. Technologies Used
 Backend: Node.js
@@ -21,6 +25,13 @@ It provides endpoints to add books, retrieve book details, update book informati
 Database: MySQL
 API Testing: Postman
 Version Control: Git and GitHub
+## 3. Team Members
+Sr. No.	Name	Role
+1Sanskruti	Team Leader
+2	Anushka	API Developer
+3	sayali	Database Developer
+4	parth	API Tester
+5	Vinayak	Documentation
 
 ## 5. Team Members
 Sr. No.	Name	Role
